@@ -1,0 +1,65 @@
+body{
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    background-color: rgba(211, 178, 89, 0.98);
+    padding: 10px; 20px
+}
+
+.logo img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin:1px ;
+}
+ .heritage{
+    margin: 0;
+    font-size: 15px;
+    color: black;
+    font-style: normal;
+
+ }
+
+.menu{
+    display: flex;
+    align-items: end;
+    list-style: none;
+    justify-content: right;
+    gap: 20px;
+}
+
+ .menu a{
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(136, 0, 255);
+ }
+
+ .menu a:hover{
+    color: brown;
+ }
+
+
+ .defilant-conteneur {  Alt="message filante"
+  overflow: hidden; /* Cache le texte qui dépasse */
+  white-space: nowrap; /* Empêche le texte de passer à la ligne */
+  width: 100%;
+  color: rgb(217, 15, 15);
+}
+
+
+.defilant-texte { alt="animatin message"
+  display: inline-block;
+  padding-left: 100%;
+  animation: defilement 15s linear infinite;
+  font-size: 30px;
+}
+
+@keyframes defilement {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(-100%, 0); }
+}
